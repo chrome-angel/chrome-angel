@@ -1,1 +1,1 @@
-## MAJOR WIP
+<img src="https://media.discordapp.net/attachments/1521550020023947355/1583593024993361990/Untitled292_20261218145932.png?ex=6b26f36e&amp;is=6b25a1ee&amp;hm=1f84571e9f21031ac0f36a8b1a7ed35b838933bf7d3b2756db5a1471ead4903b&amp;format=webp&amp;quality=lossless" alt="Image"/>
